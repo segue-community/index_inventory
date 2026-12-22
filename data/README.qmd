@@ -12,8 +12,8 @@ format:
     html-math-method: katex
     
 editor: visual
-bibliography: biblio/index_inventory.bib 
-csl: biblio/apa.csl
+bibliography: index_inventory.bib 
+csl: apa.csl
 link-citations: true
 theme: united 
 ---
