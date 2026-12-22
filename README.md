@@ -27,6 +27,8 @@ At the basis of this routemap is an index inventory, which covers the known indi
 
 Inventory of existing indices (e.g. as lines and their properties (e.g. index name, notation, reference, min and max values, spatial properties, decomposability, R implementations, etc.) as columns.
 
+Full description in the [documentation](https://segue-community.github.io/index_inventory/data/Documentation.html).
+
 ### Biblio
 
 - `index_inventory.bib`
