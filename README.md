@@ -23,9 +23,13 @@ At the basis of this routemap is an index inventory, which covers the known indi
 
 ### Data
 
+- `index_inventory.csv`
+
 Inventory of existing indices (e.g. as lines and their properties (e.g. index name, notation, reference, min and max values, spatial properties, decomposability, R implementations, etc.) as columns.
 
 ### Biblio
+
+- `index_inventory.bib`
 
 Bibtex files gathering the references used to inventorise the indices and describe their properties, including references introducting new segregsation indices.
 
